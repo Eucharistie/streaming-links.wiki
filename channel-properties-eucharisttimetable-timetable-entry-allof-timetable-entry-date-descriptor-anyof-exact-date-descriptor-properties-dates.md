@@ -13,7 +13,7 @@ undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/1/properties/dates
 
 ## dates Type
 
-`string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates-date.md))
+`string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates-date))
 
 ## dates Constraints
 

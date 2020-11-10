@@ -13,13 +13,13 @@ undefined#/properties/socialMedia/properties/youtube/anyOf/1
 
 ## 1 Type
 
-`object` ([Youtube url](channel-properties-socialmedia-properties-youtube-properties-anyof-youtube-url.md))
+`object` ([Youtube url](channel-properties-socialmedia-properties-youtube-properties-anyof-youtube-url))
 
 # Youtube url Properties
 
 | Property    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                |
 | :---------- | -------- | -------- | -------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [url](#url) | `string` | Optional | cannot be null | [Channel](channel-properties-socialmedia-properties-youtube-properties-anyof-youtube-url-properties-url.md "undefined#/properties/socialMedia/properties/youtube/anyOf/1/properties/url") |
+| [url](#url) | `string` | Optional | cannot be null | [Channel](channel-properties-socialmedia-properties-youtube-properties-anyof-youtube-url-properties-url "undefined#/properties/socialMedia/properties/youtube/anyOf/1/properties/url") |
 
 ## url
 
@@ -31,7 +31,7 @@ undefined#/properties/socialMedia/properties/youtube/anyOf/1
 -   is optional
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-socialmedia-properties-youtube-properties-anyof-youtube-url-properties-url.md "undefined#/properties/socialMedia/properties/youtube/anyOf/1/properties/url")
+-   defined in: [Channel](channel-properties-socialmedia-properties-youtube-properties-anyof-youtube-url-properties-url "undefined#/properties/socialMedia/properties/youtube/anyOf/1/properties/url")
 
 ### url Type
 

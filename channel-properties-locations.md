@@ -13,4 +13,4 @@ List of locations from which this channel streams.
 
 ## locations Type
 
-`object[]` ([Details](channel-properties-locations-items.md))
+`object[]` ([Details](channel-properties-locations-items))

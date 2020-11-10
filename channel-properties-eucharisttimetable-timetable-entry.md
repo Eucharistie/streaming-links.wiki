@@ -13,12 +13,12 @@ undefined#/properties/eucharistTimetable/items
 
 ## items Type
 
-merged type ([Timetable entry](channel-properties-eucharisttimetable-timetable-entry.md))
+merged type ([Timetable entry](channel-properties-eucharisttimetable-timetable-entry))
 
 all of
 
--   [Timetable entry main properties](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties.md "check type definition")
+-   [Timetable entry main properties](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties "check type definition")
 -   any of
 
-    -   [Weekly date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor.md "check type definition")
-    -   [Exact date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor.md "check type definition")
+    -   [Weekly date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor "check type definition")
+    -   [Exact date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor "check type definition")

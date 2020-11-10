@@ -13,17 +13,17 @@ undefined#/properties/eucharistTimetable/items/allOf/0
 
 ## 0 Type
 
-`object` ([Timetable entry main properties](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties.md))
+`object` ([Timetable entry main properties](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties))
 
 # Timetable entry main properties Properties
 
 | Property                          | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                             |
 | :-------------------------------- | --------- | -------- | -------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [time](#time)                     | `string`  | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-time.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/time")                     |
-| [kind](#kind)                     | `string`  | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/kind")                |
-| [location](#location)             | `integer` | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-location.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/location")             |
-| [language](#language)             | `string`  | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-language.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/language")             |
-| [excludingDates](#excludingdates) | `array`   | Optional | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/excludingDates") |
+| [time](#time)                     | `string`  | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-time "undefined#/properties/eucharistTimetable/items/allOf/0/properties/time")                     |
+| [kind](#kind)                     | `string`  | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type "undefined#/properties/eucharistTimetable/items/allOf/0/properties/kind")                |
+| [location](#location)             | `integer` | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-location "undefined#/properties/eucharistTimetable/items/allOf/0/properties/location")             |
+| [language](#language)             | `string`  | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-language "undefined#/properties/eucharistTimetable/items/allOf/0/properties/language")             |
+| [excludingDates](#excludingdates) | `array`   | Optional | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates "undefined#/properties/eucharistTimetable/items/allOf/0/properties/excludingDates") |
 
 ## time
 
@@ -35,7 +35,7 @@ The time of transmission in the format of: "hh:mm".
 -   is required
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-time.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/time")
+-   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-time "undefined#/properties/eucharistTimetable/items/allOf/0/properties/time")
 
 ### time Type
 
@@ -69,13 +69,13 @@ The time of transmission in the format of: "hh:mm".
 `kind`
 
 -   is required
--   Type: `string` ([Mass type](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type.md))
+-   Type: `string` ([Mass type](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type))
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/kind")
+-   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type "undefined#/properties/eucharistTimetable/items/allOf/0/properties/kind")
 
 ### kind Type
 
-`string` ([Mass type](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type.md))
+`string` ([Mass type](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type))
 
 ### kind Constraints
 
@@ -97,7 +97,7 @@ An index into the top level locations array
 -   is required
 -   Type: `integer`
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-location.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/location")
+-   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-location "undefined#/properties/eucharistTimetable/items/allOf/0/properties/location")
 
 ### location Type
 
@@ -113,7 +113,7 @@ An index into the top level locations array
 -   is required
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-language.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/language")
+-   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-language "undefined#/properties/eucharistTimetable/items/allOf/0/properties/language")
 
 ### language Type
 
@@ -127,13 +127,13 @@ An index into the top level locations array
 `excludingDates`
 
 -   is optional
--   Type: `string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates-date.md))
+-   Type: `string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates-date))
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates.md "undefined#/properties/eucharistTimetable/items/allOf/0/properties/excludingDates")
+-   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates "undefined#/properties/eucharistTimetable/items/allOf/0/properties/excludingDates")
 
 ### excludingDates Type
 
-`string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates-date.md))
+`string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates-date))
 
 ### excludingDates Constraints
 

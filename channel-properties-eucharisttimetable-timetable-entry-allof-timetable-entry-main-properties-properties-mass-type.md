@@ -13,7 +13,7 @@ undefined#/properties/eucharistTimetable/items/allOf/0/properties/kind
 
 ## kind Type
 
-`string` ([Mass type](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type.md))
+`string` ([Mass type](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-mass-type))
 
 ## kind Constraints
 

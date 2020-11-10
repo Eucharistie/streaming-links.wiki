@@ -13,13 +13,13 @@ undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0
 
 ## 0 Type
 
-`object` ([Details](channel-properties-eucharisttimetable-items-allof-1-anyof-0.md))
+`object` ([Details](channel-properties-eucharisttimetable-items-allof-1-anyof-0))
 
 # undefined Properties
 
 | Property      | Type    | Required | Nullable       | Defined by                                                                                                                                                                 |
 | :------------ | ------- | -------- | -------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [days](#days) | `array` | Optional | cannot be null | [Channel](channel-properties-eucharisttimetable-items-allof-1-anyof-0-properties-days.md "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days") |
+| [days](#days) | `array` | Optional | cannot be null | [Channel](channel-properties-eucharisttimetable-items-allof-1-anyof-0-properties-days "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days") |
 
 ## days
 
@@ -31,7 +31,7 @@ undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0
 -   is optional
 -   Type: `string[]`
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable-items-allof-1-anyof-0-properties-days.md "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days")
+-   defined in: [Channel](channel-properties-eucharisttimetable-items-allof-1-anyof-0-properties-days "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days")
 
 ### days Type
 

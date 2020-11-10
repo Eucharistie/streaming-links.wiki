@@ -13,9 +13,9 @@ undefined#/properties/eucharistTimetable/allOf/1
 
 ## 1 Type
 
-merged type ([Details](channel-properties-eucharisttimetable-allof-1.md))
+merged type ([Details](channel-properties-eucharisttimetable-allof-1))
 
 any of
 
--   [Untitled object in Channel](channel-properties-eucharisttimetable-allof-1-anyof-0.md "check type definition")
--   [Untitled object in Channel](channel-properties-eucharisttimetable-allof-1-anyof-1.md "check type definition")
+-   [Untitled object in Channel](channel-properties-eucharisttimetable-allof-1-anyof-0 "check type definition")
+-   [Untitled object in Channel](channel-properties-eucharisttimetable-allof-1-anyof-1 "check type definition")

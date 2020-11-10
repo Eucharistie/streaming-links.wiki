@@ -13,7 +13,7 @@ undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days/i
 
 ## items Type
 
-`string` ([Weekdays](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days-weekdays.md))
+`string` ([Weekdays](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days-weekdays))
 
 ## items Constraints
 

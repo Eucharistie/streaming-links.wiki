@@ -13,9 +13,9 @@ Describes the dates at which the entry occurs in the timetable
 
 ## 1 Type
 
-merged type ([Timetable entry date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor.md))
+merged type ([Timetable entry date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor))
 
 any of
 
--   [Weekly date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor.md "check type definition")
--   [Exact date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor.md "check type definition")
+-   [Weekly date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor "check type definition")
+-   [Exact date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor "check type definition")

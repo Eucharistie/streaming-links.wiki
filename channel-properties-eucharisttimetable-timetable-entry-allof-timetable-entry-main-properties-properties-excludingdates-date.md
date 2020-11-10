@@ -13,7 +13,7 @@ undefined#/properties/eucharistTimetable/items/allOf/0/properties/excludingDates
 
 ## items Type
 
-`string` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates-date.md))
+`string` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-main-properties-properties-excludingdates-date))
 
 ## items Constraints
 

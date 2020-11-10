@@ -13,4 +13,4 @@ undefined#/properties/socialMedia/properties/other
 
 ## other Type
 
-`string[]` ([Social media URL](channel-properties-socialmedia-properties-other-social-media-url.md))
+`string[]` ([Social media URL](channel-properties-socialmedia-properties-other-social-media-url))

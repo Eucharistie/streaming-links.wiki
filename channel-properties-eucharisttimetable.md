@@ -13,4 +13,4 @@ undefined#/properties/eucharistTimetable
 
 ## eucharistTimetable Type
 
-an array of merged types ([Timetable entry](channel-properties-eucharisttimetable-timetable-entry.md))
+an array of merged types ([Timetable entry](channel-properties-eucharisttimetable-timetable-entry))

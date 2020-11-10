@@ -13,12 +13,12 @@ undefined#/properties/eucharistTimetable/items
 
 ## items Type
 
-merged type ([Details](channel-properties-eucharisttimetable-items.md))
+merged type ([Details](channel-properties-eucharisttimetable-items))
 
 all of
 
--   [Timetable entry](channel-properties-eucharisttimetable-items-allof-timetable-entry.md "check type definition")
+-   [Timetable entry](channel-properties-eucharisttimetable-items-allof-timetable-entry "check type definition")
 -   any of
 
-    -   [Untitled object in Channel](channel-properties-eucharisttimetable-items-allof-1-anyof-0.md "check type definition")
-    -   [Untitled object in Channel](channel-properties-eucharisttimetable-items-allof-1-anyof-1.md "check type definition")
+    -   [Untitled object in Channel](channel-properties-eucharisttimetable-items-allof-1-anyof-0 "check type definition")
+    -   [Untitled object in Channel](channel-properties-eucharisttimetable-items-allof-1-anyof-1 "check type definition")

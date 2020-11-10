@@ -13,13 +13,13 @@ undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/1
 
 ## 1 Type
 
-`object` ([Exact date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor.md))
+`object` ([Exact date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor))
 
 # Exact date descriptor Properties
 
 | Property        | Type    | Required | Nullable       | Defined by                                                                                                                                                                                                                               |
 | :-------------- | ------- | -------- | -------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [dates](#dates) | `array` | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates.md "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/1/properties/dates") |
+| [dates](#dates) | `array` | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/1/properties/dates") |
 
 ## dates
 
@@ -29,13 +29,13 @@ undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/1
 `dates`
 
 -   is required
--   Type: `string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates-date.md))
+-   Type: `string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates-date))
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates.md "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/1/properties/dates")
+-   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/1/properties/dates")
 
 ### dates Type
 
-`string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates-date.md))
+`string[]` ([Date](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-exact-date-descriptor-properties-dates-date))
 
 ### dates Constraints
 

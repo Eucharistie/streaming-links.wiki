@@ -13,13 +13,13 @@ undefined#/properties/socialMedia/properties/youtube/anyOf/0
 
 ## 0 Type
 
-`object` ([Details](channel-properties-socialmedia-properties-youtube-anyof-0.md))
+`object` ([Details](channel-properties-socialmedia-properties-youtube-anyof-0))
 
 # undefined Properties
 
 | Property                | Type     | Required | Nullable       | Defined by                                                                                                                                                                       |
 | :---------------------- | -------- | -------- | -------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [channelID](#channelid) | `string` | Optional | cannot be null | [Channel](channel-properties-socialmedia-properties-youtube-anyof-0-properties-channelid.md "undefined#/properties/socialMedia/properties/youtube/anyOf/0/properties/channelID") |
+| [channelID](#channelid) | `string` | Optional | cannot be null | [Channel](channel-properties-socialmedia-properties-youtube-anyof-0-properties-channelid "undefined#/properties/socialMedia/properties/youtube/anyOf/0/properties/channelID") |
 
 ## channelID
 
@@ -31,7 +31,7 @@ undefined#/properties/socialMedia/properties/youtube/anyOf/0
 -   is optional
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-socialmedia-properties-youtube-anyof-0-properties-channelid.md "undefined#/properties/socialMedia/properties/youtube/anyOf/0/properties/channelID")
+-   defined in: [Channel](channel-properties-socialmedia-properties-youtube-anyof-0-properties-channelid "undefined#/properties/socialMedia/properties/youtube/anyOf/0/properties/channelID")
 
 ### channelID Type
 

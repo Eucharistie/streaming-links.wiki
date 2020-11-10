@@ -13,15 +13,15 @@ Links to social media accounts of this channel
 
 ## socialMedia Type
 
-`object` ([Social media links](channel-properties-social-media-links.md))
+`object` ([Social media links](channel-properties-social-media-links))
 
 # Social media links Properties
 
 | Property              | Type     | Required | Nullable       | Defined by                                                                                                                               |
 | :-------------------- | -------- | -------- | -------------- | :--------------------------------------------------------------------------------------------------------------------------------------- |
-| [youtube](#youtube)   | Merged   | Optional | cannot be null | [Channel](channel-properties-social-media-links-properties-youtube-properties.md "undefined#/properties/socialMedia/properties/youtube") |
-| [facebook](#facebook) | `object` | Optional | cannot be null | [Channel](channel-properties-social-media-links-properties-facebook.md "undefined#/properties/socialMedia/properties/facebook")          |
-| [other](#other)       | `array`  | Optional | cannot be null | [Channel](channel-properties-social-media-links-properties-other.md "undefined#/properties/socialMedia/properties/other")                |
+| [youtube](#youtube)   | Merged   | Optional | cannot be null | [Channel](channel-properties-social-media-links-properties-youtube-properties "undefined#/properties/socialMedia/properties/youtube") |
+| [facebook](#facebook) | `object` | Optional | cannot be null | [Channel](channel-properties-social-media-links-properties-facebook "undefined#/properties/socialMedia/properties/facebook")          |
+| [other](#other)       | `array`  | Optional | cannot be null | [Channel](channel-properties-social-media-links-properties-other "undefined#/properties/socialMedia/properties/other")                |
 
 ## youtube
 
@@ -31,18 +31,18 @@ Links to social media accounts of this channel
 `youtube`
 
 -   is optional
--   Type: merged type ([Youtube properties](channel-properties-social-media-links-properties-youtube-properties.md))
+-   Type: merged type ([Youtube properties](channel-properties-social-media-links-properties-youtube-properties))
 -   cannot be null
--   defined in: [Channel](channel-properties-social-media-links-properties-youtube-properties.md "undefined#/properties/socialMedia/properties/youtube")
+-   defined in: [Channel](channel-properties-social-media-links-properties-youtube-properties "undefined#/properties/socialMedia/properties/youtube")
 
 ### youtube Type
 
-merged type ([Youtube properties](channel-properties-social-media-links-properties-youtube-properties.md))
+merged type ([Youtube properties](channel-properties-social-media-links-properties-youtube-properties))
 
 any of
 
--   [Youtube channel ID](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id.md "check type definition")
--   [Youtube url](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-url.md "check type definition")
+-   [Youtube channel ID](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id "check type definition")
+-   [Youtube url](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-url "check type definition")
 
 ## facebook
 
@@ -52,13 +52,13 @@ any of
 `facebook`
 
 -   is optional
--   Type: `object` ([Details](channel-properties-social-media-links-properties-facebook.md))
+-   Type: `object` ([Details](channel-properties-social-media-links-properties-facebook))
 -   cannot be null
--   defined in: [Channel](channel-properties-social-media-links-properties-facebook.md "undefined#/properties/socialMedia/properties/facebook")
+-   defined in: [Channel](channel-properties-social-media-links-properties-facebook "undefined#/properties/socialMedia/properties/facebook")
 
 ### facebook Type
 
-`object` ([Details](channel-properties-social-media-links-properties-facebook.md))
+`object` ([Details](channel-properties-social-media-links-properties-facebook))
 
 ## other
 
@@ -68,13 +68,13 @@ any of
 `other`
 
 -   is optional
--   Type: `string[]` ([Social media URL](channel-properties-social-media-links-properties-other-social-media-url.md))
+-   Type: `string[]` ([Social media URL](channel-properties-social-media-links-properties-other-social-media-url))
 -   cannot be null
--   defined in: [Channel](channel-properties-social-media-links-properties-other.md "undefined#/properties/socialMedia/properties/other")
+-   defined in: [Channel](channel-properties-social-media-links-properties-other "undefined#/properties/socialMedia/properties/other")
 
 ### other Type
 
-`string[]` ([Social media URL](channel-properties-social-media-links-properties-other-social-media-url.md))
+`string[]` ([Social media URL](channel-properties-social-media-links-properties-other-social-media-url))
 
 ### other Constraints
 

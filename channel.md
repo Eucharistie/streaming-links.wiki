@@ -13,19 +13,19 @@ A channel that broadcasts the Holy Mass
 
 ## Channel Type
 
-`object` ([Channel](channel.md))
+`object` ([Channel](channel))
 
 # Channel Properties
 
 | Property                                  | Type     | Required | Nullable       | Defined by                                                                                     |
 | :---------------------------------------- | -------- | -------- | -------------- | :--------------------------------------------------------------------------------------------- |
-| [name](#name)                             | `string` | Required | cannot be null | [Channel](channel-properties-name.md "undefined#/properties/name")                             |
-| [shortName](#shortname)                   | `string` | Optional | cannot be null | [Channel](channel-properties-shortname.md "undefined#/properties/shortName")                   |
-| [locations](#locations)                   | `array`  | Required | cannot be null | [Channel](channel-properties-locations.md "undefined#/properties/locations")                   |
-| [priests](#priests)                       | `array`  | Required | cannot be null | [Channel](channel-properties-priests.md "undefined#/properties/priests")                       |
-| [website](#website)                       | `string` | Optional | cannot be null | [Channel](channel-properties-website.md "undefined#/properties/website")                       |
-| [socialMedia](#socialmedia)               | `object` | Optional | cannot be null | [Channel](channel-properties-social-media-links.md "undefined#/properties/socialMedia")        |
-| [eucharistTimetable](#eucharisttimetable) | `array`  | Required | cannot be null | [Channel](channel-properties-eucharisttimetable.md "undefined#/properties/eucharistTimetable") |
+| [name](#name)                             | `string` | Required | cannot be null | [Channel](channel-properties-name "undefined#/properties/name")                             |
+| [shortName](#shortname)                   | `string` | Optional | cannot be null | [Channel](channel-properties-shortname "undefined#/properties/shortName")                   |
+| [locations](#locations)                   | `array`  | Required | cannot be null | [Channel](channel-properties-locations "undefined#/properties/locations")                   |
+| [priests](#priests)                       | `array`  | Required | cannot be null | [Channel](channel-properties-priests "undefined#/properties/priests")                       |
+| [website](#website)                       | `string` | Optional | cannot be null | [Channel](channel-properties-website "undefined#/properties/website")                       |
+| [socialMedia](#socialmedia)               | `object` | Optional | cannot be null | [Channel](channel-properties-social-media-links "undefined#/properties/socialMedia")        |
+| [eucharistTimetable](#eucharisttimetable) | `array`  | Required | cannot be null | [Channel](channel-properties-eucharisttimetable "undefined#/properties/eucharistTimetable") |
 
 ## name
 
@@ -37,7 +37,7 @@ The name of the channel
 -   is required
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-name.md "undefined#/properties/name")
+-   defined in: [Channel](channel-properties-name "undefined#/properties/name")
 
 ### name Type
 
@@ -53,7 +53,7 @@ An abbreviation of the name to show in compact spaces such as timetables
 -   is optional
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-shortname.md "undefined#/properties/shortName")
+-   defined in: [Channel](channel-properties-shortname "undefined#/properties/shortName")
 
 ### shortName Type
 
@@ -67,13 +67,13 @@ List of locations from which this channel streams.
 `locations`
 
 -   is required
--   Type: `object[]` ([Details](channel-properties-locations-items.md))
+-   Type: `object[]` ([Details](channel-properties-locations-items))
 -   cannot be null
--   defined in: [Channel](channel-properties-locations.md "undefined#/properties/locations")
+-   defined in: [Channel](channel-properties-locations "undefined#/properties/locations")
 
 ### locations Type
 
-`object[]` ([Details](channel-properties-locations-items.md))
+`object[]` ([Details](channel-properties-locations-items))
 
 ## priests
 
@@ -85,7 +85,7 @@ List of priest names who celebrate the eucharist
 -   is required
 -   Type: `string[]`
 -   cannot be null
--   defined in: [Channel](channel-properties-priests.md "undefined#/properties/priests")
+-   defined in: [Channel](channel-properties-priests "undefined#/properties/priests")
 
 ### priests Type
 
@@ -105,7 +105,7 @@ A homepage for the channel
 -   is optional
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-website.md "undefined#/properties/website")
+-   defined in: [Channel](channel-properties-website "undefined#/properties/website")
 
 ### website Type
 
@@ -123,13 +123,13 @@ Links to social media accounts of this channel
 `socialMedia`
 
 -   is optional
--   Type: `object` ([Social media links](channel-properties-social-media-links.md))
+-   Type: `object` ([Social media links](channel-properties-social-media-links))
 -   cannot be null
--   defined in: [Channel](channel-properties-social-media-links.md "undefined#/properties/socialMedia")
+-   defined in: [Channel](channel-properties-social-media-links "undefined#/properties/socialMedia")
 
 ### socialMedia Type
 
-`object` ([Social media links](channel-properties-social-media-links.md))
+`object` ([Social media links](channel-properties-social-media-links))
 
 ## eucharistTimetable
 
@@ -139,10 +139,10 @@ Links to social media accounts of this channel
 `eucharistTimetable`
 
 -   is required
--   Type: an array of merged types ([Timetable entry](channel-properties-eucharisttimetable-timetable-entry.md))
+-   Type: an array of merged types ([Timetable entry](channel-properties-eucharisttimetable-timetable-entry))
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable.md "undefined#/properties/eucharistTimetable")
+-   defined in: [Channel](channel-properties-eucharisttimetable "undefined#/properties/eucharistTimetable")
 
 ### eucharistTimetable Type
 
-an array of merged types ([Timetable entry](channel-properties-eucharisttimetable-timetable-entry.md))
+an array of merged types ([Timetable entry](channel-properties-eucharisttimetable-timetable-entry))

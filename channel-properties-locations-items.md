@@ -13,16 +13,16 @@ undefined#/properties/locations/items
 
 ## items Type
 
-`object` ([Details](channel-properties-locations-items.md))
+`object` ([Details](channel-properties-locations-items))
 
 # undefined Properties
 
 | Property                  | Type      | Required | Nullable       | Defined by                                                                                                                           |
 | :------------------------ | --------- | -------- | -------------- | :----------------------------------------------------------------------------------------------------------------------------------- |
-| [postalCode](#postalcode) | `integer` | Required | cannot be null | [Channel](channel-properties-locations-items-properties-postalcode.md "undefined#/properties/locations/items/properties/postalCode") |
-| [diocese](#diocese)       | `string`  | Required | cannot be null | [Channel](channel-properties-locations-items-properties-diocese.md "undefined#/properties/locations/items/properties/diocese")       |
-| [country](#country)       | `string`  | Required | cannot be null | [Channel](channel-properties-locations-items-properties-country.md "undefined#/properties/locations/items/properties/country")       |
-| [city](#city)             | `string`  | Optional | cannot be null | [Channel](channel-properties-locations-items-properties-city.md "undefined#/properties/locations/items/properties/city")             |
+| [postalCode](#postalcode) | `integer` | Required | cannot be null | [Channel](channel-properties-locations-items-properties-postalcode "undefined#/properties/locations/items/properties/postalCode") |
+| [diocese](#diocese)       | `string`  | Required | cannot be null | [Channel](channel-properties-locations-items-properties-diocese "undefined#/properties/locations/items/properties/diocese")       |
+| [country](#country)       | `string`  | Required | cannot be null | [Channel](channel-properties-locations-items-properties-country "undefined#/properties/locations/items/properties/country")       |
+| [city](#city)             | `string`  | Optional | cannot be null | [Channel](channel-properties-locations-items-properties-city "undefined#/properties/locations/items/properties/city")             |
 
 ## postalCode
 
@@ -34,7 +34,7 @@ undefined#/properties/locations/items
 -   is required
 -   Type: `integer`
 -   cannot be null
--   defined in: [Channel](channel-properties-locations-items-properties-postalcode.md "undefined#/properties/locations/items/properties/postalCode")
+-   defined in: [Channel](channel-properties-locations-items-properties-postalcode "undefined#/properties/locations/items/properties/postalCode")
 
 ### postalCode Type
 
@@ -50,7 +50,7 @@ undefined#/properties/locations/items
 -   is required
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-locations-items-properties-diocese.md "undefined#/properties/locations/items/properties/diocese")
+-   defined in: [Channel](channel-properties-locations-items-properties-diocese "undefined#/properties/locations/items/properties/diocese")
 
 ### diocese Type
 
@@ -66,7 +66,7 @@ undefined#/properties/locations/items
 -   is required
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-locations-items-properties-country.md "undefined#/properties/locations/items/properties/country")
+-   defined in: [Channel](channel-properties-locations-items-properties-country "undefined#/properties/locations/items/properties/country")
 
 ### country Type
 
@@ -82,7 +82,7 @@ undefined#/properties/locations/items
 -   is optional
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-locations-items-properties-city.md "undefined#/properties/locations/items/properties/city")
+-   defined in: [Channel](channel-properties-locations-items-properties-city "undefined#/properties/locations/items/properties/city")
 
 ### city Type
 

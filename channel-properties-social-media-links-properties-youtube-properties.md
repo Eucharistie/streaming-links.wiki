@@ -13,9 +13,9 @@ undefined#/properties/socialMedia/properties/youtube
 
 ## youtube Type
 
-merged type ([Youtube properties](channel-properties-social-media-links-properties-youtube-properties.md))
+merged type ([Youtube properties](channel-properties-social-media-links-properties-youtube-properties))
 
 any of
 
--   [Youtube channel ID](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id.md "check type definition")
--   [Youtube url](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-url.md "check type definition")
+-   [Youtube channel ID](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id "check type definition")
+-   [Youtube url](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-url "check type definition")

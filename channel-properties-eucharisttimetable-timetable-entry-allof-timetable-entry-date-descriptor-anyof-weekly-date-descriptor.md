@@ -13,13 +13,13 @@ Indicates the weekdays at which an entry occurs in the timetable
 
 ## 0 Type
 
-`object` ([Weekly date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor.md))
+`object` ([Weekly date descriptor](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor))
 
 # Weekly date descriptor Properties
 
 | Property      | Type    | Required | Nullable       | Defined by                                                                                                                                                                                                                              |
 | :------------ | ------- | -------- | -------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [days](#days) | `array` | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days.md "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days") |
+| [days](#days) | `array` | Required | cannot be null | [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days") |
 
 ## days
 
@@ -29,13 +29,13 @@ Indicates the weekdays at which an entry occurs in the timetable
 `days`
 
 -   is required
--   Type: `string[]` ([Weekdays](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days-weekdays.md))
+-   Type: `string[]` ([Weekdays](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days-weekdays))
 -   cannot be null
--   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days.md "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days")
+-   defined in: [Channel](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days "undefined#/properties/eucharistTimetable/items/allOf/1/anyOf/0/properties/days")
 
 ### days Type
 
-`string[]` ([Weekdays](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days-weekdays.md))
+`string[]` ([Weekdays](channel-properties-eucharisttimetable-timetable-entry-allof-timetable-entry-date-descriptor-anyof-weekly-date-descriptor-properties-days-weekdays))
 
 ### days Constraints
 

@@ -13,7 +13,7 @@ undefined#/properties/socialMedia/properties/other/items
 
 ## items Type
 
-`string` ([Social media URL](channel-properties-social-media-links-properties-other-social-media-url.md))
+`string` ([Social media URL](channel-properties-social-media-links-properties-other-social-media-url))
 
 ## items Constraints
 

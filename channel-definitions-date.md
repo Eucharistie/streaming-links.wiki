@@ -13,7 +13,7 @@ undefined#/definitions/date
 
 ## date Type
 
-`string` ([Date](channel-definitions-date.md))
+`string` ([Date](channel-definitions-date))
 
 ## date Constraints
 

@@ -13,13 +13,13 @@ undefined#/properties/socialMedia/properties/youtube/anyOf/0
 
 ## 0 Type
 
-`object` ([Youtube channel ID](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id.md))
+`object` ([Youtube channel ID](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id))
 
 # Youtube channel ID Properties
 
 | Property                | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                          |
 | :---------------------- | -------- | -------- | -------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [channelID](#channelid) | `string` | Optional | cannot be null | [Channel](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id-properties-channelid.md "undefined#/properties/socialMedia/properties/youtube/anyOf/0/properties/channelID") |
+| [channelID](#channelid) | `string` | Optional | cannot be null | [Channel](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id-properties-channelid "undefined#/properties/socialMedia/properties/youtube/anyOf/0/properties/channelID") |
 
 ## channelID
 
@@ -31,7 +31,7 @@ undefined#/properties/socialMedia/properties/youtube/anyOf/0
 -   is optional
 -   Type: `string`
 -   cannot be null
--   defined in: [Channel](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id-properties-channelid.md "undefined#/properties/socialMedia/properties/youtube/anyOf/0/properties/channelID")
+-   defined in: [Channel](channel-properties-social-media-links-properties-youtube-properties-anyof-youtube-channel-id-properties-channelid "undefined#/properties/socialMedia/properties/youtube/anyOf/0/properties/channelID")
 
 ### channelID Type
 
